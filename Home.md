@@ -1,7 +1,5 @@
 Welcome to the GoogleLearningData wiki!
 
-`Method 1`
-
 **Creating a Flexible Course Evaluation Form Using Google Ecosystem**
 
 This document provides step-by-step instructions to implement a course evaluation system using Google Forms, Google Sheets, and Google Apps Script. The focus is to enable dynamic, decentralized data collection while ensuring simplicity and flexibility for educators and students.
