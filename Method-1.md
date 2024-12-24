@@ -56,6 +56,7 @@ This document provides step-by-step instructions to implement a course evaluatio
 1. **Open Google Apps Script**:
 
    - In the linked Google Sheet, go to **Extensions > Apps Script**.
+   - https://script.google.com/
 
 2. **Add the Script**:
 
