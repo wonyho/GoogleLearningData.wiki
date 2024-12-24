@@ -48,7 +48,11 @@ This document provides step-by-step instructions to implement a course evaluatio
    ```
 
    - Replace `<FORM_ID>` with your form’s unique ID.
+   - For my MediaWiki case, I set up the localsetting to accept iframe and coded like
 
+```html
+   <iframe key="Google" level = "www" path="forms/d/e/1FAIpQLScwhZiI28UDpQhNU95euqYeOjEurJjBdU8SwqaUj6-z0E63WA/viewform?embedded=true" width="640px" height="800px"/>
+   ```
 ---
 
 #### **Step 3: Redirect Responses Using Google Apps Script**
