@@ -1,19 +1,19 @@
-**Method 2: Behavior Tracking
+**Method 2: Behavior Tracking**
 
 This method implements JavaScript-based data tracking to monitor learner behavior on educational platforms. It provides educators with valuable insights into learner engagement levels by capturing user activity metrics and dynamically storing them in Google Sheets using Google Apps Script.
 
 ---
 
-### **Overview of Features
+### **Overview of Features**
 1. **Dynamic Behavior Tracking: Automatically captures and records user interactions, such as time spent on pages and scrolling depth.
 2. **Customizable Metrics: Tracks various behaviors like click frequency, engagement time, or specific page interactions.
 3. **Automated Data Transfer: Sends collected data directly to a Google Sheet for analysis.
 
 ---
 
-### **Step-by-Step Implementation
+### **Step-by-Step Implementation**
 
-#### **Step 1: JavaScript-Based Tracking
+#### **Step 1: JavaScript-Based Tracking**
 
 To collect user behavior data:
 
@@ -44,13 +44,15 @@ window.addEventListener('beforeunload', () => {
 
 2. Ensure the fetch URL (your-script-id) is replaced with your deployed Google Apps Script Web App ID.
 
-Step 2: Google Apps Script Setup
+#### **Step 2: Google Apps Script Setup**
+
 Create a New Script:
 
 Open the target Google Sheet.
 Go to Extensions > Apps Script to open the script editor.
 Add the Following Code:
 
+'''
 javascript
 Copy code
 function doPost(e) {
@@ -61,6 +63,8 @@ function doPost(e) {
   sheet.appendRow([new Date(), params.page, params.duration, params.user]);
   return ContentService.createTextOutput("Data recorded successfully.");
 }
+'''
+
 Replace "your-google-sheet-id" with the ID of your Google Sheet where you want the data to be stored.
 
 Deploy the Script as a Web App:
@@ -80,19 +84,26 @@ Engagement with additional resources (e.g., videos or exercises).
 Overall participation in optional activities.
 By analyzing this data, the instructor can identify chapters that require further clarification or determine which activities are most engaging.
 
-Benefits
+---
+
+### **Benefits**
 Enhanced Engagement Insights:
 Helps identify trends in user behavior to improve course design.
 Easy Integration:
 The lightweight JavaScript snippet can be embedded in any webpage.
 Customizable Tracking:
 Allows educators to monitor a wide range of metrics.
-Challenges
+---
+
+### **Challenges**
 Data Privacy:
 Ensure compliance with data regulations like GDPR or FERPA, especially if user identification is collected.
 Script Management:
 Requires access to the webpage source code for JavaScript implementation.
-Next Steps
+
+---
+
+### **Next Steps**
 Share the tracking implementation with educators.
 Analyze the collected data to refine course content and improve learner engagement.
 Consider additional features, such as integrating analytics tools for automated reporting.
