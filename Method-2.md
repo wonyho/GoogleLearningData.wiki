@@ -20,7 +20,6 @@ To collect user behavior data:
 1. Include the following JavaScript snippet on the webpage to track user interactions:
 
 '''javascript
-Copy code
 // Start tracking time
 let startTime = Date.now();
 
@@ -54,7 +53,6 @@ Add the Following Code:
 
 '''
 javascript
-Copy code
 function doPost(e) {
   const params = JSON.parse(e.postData.contents);
   const sheet = SpreadsheetApp.openById("your-google-sheet-id").getActiveSheet();
