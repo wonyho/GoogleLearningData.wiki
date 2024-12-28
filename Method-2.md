@@ -189,7 +189,6 @@ Verify the tracking data is being sent to your Google Sheet.
 If you want the tracking script to run only on specific pages, modify the JavaScript to include page-based conditions:
 
 ```javascript
-Copy code
 if (mw.config.get('wgPageName') === 'Target_Page') {
   // Tracking logic here
   console.log('Tracking enabled for this page.');
