@@ -1,6 +1,7 @@
 Welcome to the GoogleLearningData wiki!
 
 [[Method 1]]
+[[Method 2]]
 
 **Creating a Flexible Course Evaluation Form Using Google Ecosystem**
 
