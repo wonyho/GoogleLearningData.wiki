@@ -19,7 +19,7 @@ To collect user behavior data:
 
 1. Include the following JavaScript snippet on the webpage to track user interactions:
 
-'''javascript
+```javascript
 // Start tracking time
 let startTime = Date.now();
 
@@ -39,7 +39,7 @@ window.addEventListener('beforeunload', () => {
     headers: { 'Content-Type': 'application/json' },
   });
 });
-'''
+```
 
 2. Ensure the fetch URL (your-script-id) is replaced with your deployed Google Apps Script Web App ID.
 
