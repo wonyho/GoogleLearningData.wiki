@@ -115,9 +115,9 @@ Open your MediaWiki LocalSettings.php file (found in the root directory of your 
 
 Add the following line to load the Gadgets extension:
 
-php
-Copy code
+```php
 wfLoadExtension('Gadgets');
+```
 Save the file and reload your MediaWiki site. This activates the Gadgets extension.
 
 2. Create the Gadgets Definition Page
@@ -127,7 +127,7 @@ Go to https://your-wiki-url/wiki/MediaWiki:Gadgets-definition on your wiki.
 
 Add a definition for your behavior tracking script. For example:
 
-plaintext
+```plaintext
 Copy code
 * BehaviorTracking[ResourceLoader|default]|BehaviorTracking.js
 BehaviorTracking: Name of the gadget.
@@ -140,8 +140,8 @@ Go to https://your-wiki-url/wiki/MediaWiki:Gadget-BehaviorTracking.js.
 
 Add your JavaScript code. For example:
 
-javascript
-Copy code
+```javascript
+
 // Start tracking time
 let startTime = Date.now();
 
@@ -161,6 +161,7 @@ window.addEventListener('beforeunload', () => {
     headers: { 'Content-Type': 'application/json' },
   }).catch(err => console.error('Error sending tracking data:', err));
 });
+```
 Save the JavaScript file.
 
 4. (Optional) Customize Gadget Loading
@@ -168,27 +169,33 @@ By default, the gadget will load for all users if you included default in the de
 
 Remove |default from MediaWiki:Gadgets-definition:
 
-plaintext
+```plaintext
 Copy code
 * BehaviorTracking[ResourceLoader]|BehaviorTracking.js
+```
+
 Instruct users to enable the gadget via their preferences:
 
 Users can go to https://your-wiki-url/wiki/Special:Preferences.
 Under the Gadgets tab, they can enable the BehaviorTracking gadget.
+
 5. Test the Gadget
 Clear your browser cache (to ensure the latest JavaScript loads).
 Visit a page on your wiki to confirm the tracking behavior is active.
 Perform actions like spending time on the page and reloading it.
 Verify the tracking data is being sent to your Google Sheet.
+
 6. Optional: Restrict Gadget to Certain Pages
 If you want the tracking script to run only on specific pages, modify the JavaScript to include page-based conditions:
 
-javascript
+```javascript
 Copy code
 if (mw.config.get('wgPageName') === 'Target_Page') {
   // Tracking logic here
   console.log('Tracking enabled for this page.');
 }
+```
+
 Replace Target_Page with the page's title.
 
 Summary of Steps
