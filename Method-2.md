@@ -51,8 +51,7 @@ Open the target Google Sheet.
 Go to Extensions > Apps Script to open the script editor.
 Add the Following Code:
 
-'''
-javascript
+```javascript
 function doPost(e) {
   const params = JSON.parse(e.postData.contents);
   const sheet = SpreadsheetApp.openById("your-google-sheet-id").getActiveSheet();
@@ -61,7 +60,7 @@ function doPost(e) {
   sheet.appendRow([new Date(), params.page, params.duration, params.user]);
   return ContentService.createTextOutput("Data recorded successfully.");
 }
-'''
+```
 
 Replace "your-google-sheet-id" with the ID of your Google Sheet where you want the data to be stored.
 
