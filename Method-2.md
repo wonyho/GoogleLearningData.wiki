@@ -107,3 +107,93 @@ Requires access to the webpage source code for JavaScript implementation.
 Share the tracking implementation with educators.
 Analyze the collected data to refine course content and improve learner engagement.
 Consider additional features, such as integrating analytics tools for automated reporting.
+
+---
+This is for my MediaWiki implementation:
+1. Enable the Gadgets Extension
+Open your MediaWiki LocalSettings.php file (found in the root directory of your MediaWiki installation).
+
+Add the following line to load the Gadgets extension:
+
+php
+Copy code
+wfLoadExtension('Gadgets');
+Save the file and reload your MediaWiki site. This activates the Gadgets extension.
+
+2. Create the Gadgets Definition Page
+The MediaWiki:Gadgets-definition page is where you define all your gadgets.
+
+Go to https://your-wiki-url/wiki/MediaWiki:Gadgets-definition on your wiki.
+
+Add a definition for your behavior tracking script. For example:
+
+plaintext
+Copy code
+* BehaviorTracking[ResourceLoader|default]|BehaviorTracking.js
+BehaviorTracking: Name of the gadget.
+[ResourceLoader|default]: Specifies that the script will use the ResourceLoader and will load by default for all users.
+BehaviorTracking.js: Name of the JavaScript file containing the tracking code.
+Save the page.
+
+3. Create the Gadget JavaScript File
+Go to https://your-wiki-url/wiki/MediaWiki:Gadget-BehaviorTracking.js.
+
+Add your JavaScript code. For example:
+
+javascript
+Copy code
+// Start tracking time
+let startTime = Date.now();
+
+// Monitor user behavior before page unload
+window.addEventListener('beforeunload', () => {
+  const duration = Date.now() - startTime; // Time spent on the page
+  const trackingData = {
+    page: location.href, // Page URL
+    duration: duration, // Time in milliseconds
+    user: mw.config.get('wgUserName') || "Anonymous" // Optional user information
+  };
+
+  // Send data to Google Apps Script Web App
+  fetch('https://script.google.com/macros/s/your-script-id/exec', {
+    method: 'POST',
+    body: JSON.stringify(trackingData),
+    headers: { 'Content-Type': 'application/json' },
+  }).catch(err => console.error('Error sending tracking data:', err));
+});
+Save the JavaScript file.
+
+4. (Optional) Customize Gadget Loading
+By default, the gadget will load for all users if you included default in the definition. However, you can make it optional:
+
+Remove |default from MediaWiki:Gadgets-definition:
+
+plaintext
+Copy code
+* BehaviorTracking[ResourceLoader]|BehaviorTracking.js
+Instruct users to enable the gadget via their preferences:
+
+Users can go to https://your-wiki-url/wiki/Special:Preferences.
+Under the Gadgets tab, they can enable the BehaviorTracking gadget.
+5. Test the Gadget
+Clear your browser cache (to ensure the latest JavaScript loads).
+Visit a page on your wiki to confirm the tracking behavior is active.
+Perform actions like spending time on the page and reloading it.
+Verify the tracking data is being sent to your Google Sheet.
+6. Optional: Restrict Gadget to Certain Pages
+If you want the tracking script to run only on specific pages, modify the JavaScript to include page-based conditions:
+
+javascript
+Copy code
+if (mw.config.get('wgPageName') === 'Target_Page') {
+  // Tracking logic here
+  console.log('Tracking enabled for this page.');
+}
+Replace Target_Page with the page's title.
+
+Summary of Steps
+Enable Gadgets in LocalSettings.php.
+Define the gadget in MediaWiki:Gadgets-definition.
+Write the tracking script in MediaWiki:Gadget-BehaviorTracking.js.
+Test the implementation.
+With this setup, the gadget will work seamlessly on MediaWiki. If you need help with testing or debugging, let me know! 😊
