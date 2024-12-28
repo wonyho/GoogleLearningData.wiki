@@ -85,12 +85,12 @@ By analyzing this data, the instructor can identify chapters that require furthe
 
 ### **Benefits**
 
-Enhanced Engagement Insights:
-Helps identify trends in user behavior to improve course design.
-Easy Integration:
-The lightweight JavaScript snippet can be embedded in any webpage.
-Customizable Tracking:
-Allows educators to monitor a wide range of metrics.
+******Enhanced Engagement Insights:******
+******Helps identify trends in user behavior to improve course design.******
+******Easy Integration:******
+******The lightweight JavaScript snippet can be embedded in any webpage.******
+******Customizable Tracking:******
+******Allows educators to monitor a wide range of metrics.******
 ---
 
 ### **Challenges**
