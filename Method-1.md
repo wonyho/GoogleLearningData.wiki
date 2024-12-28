@@ -4,7 +4,7 @@ This document provides step-by-step instructions to implement a course evaluatio
 
 ---
 
-### **Overview of Features**
+### **Overview of Features**  
 
 1. **Dynamic Course Evaluation Form**: Allows students to evaluate courses by embedding a Google Form in a webpage.
 2. **Personalized Data Collection**: Students can specify the professor’s spreadsheet for redirection.
