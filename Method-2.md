@@ -5,9 +5,9 @@ This method implements JavaScript-based data tracking to monitor learner behavio
 ---
 
 ### **Overview of Features**
-1. **Dynamic Behavior Tracking: Automatically captures and records user interactions, such as time spent on pages and scrolling depth.
-2. **Customizable Metrics: Tracks various behaviors like click frequency, engagement time, or specific page interactions.
-3. **Automated Data Transfer: Sends collected data directly to a Google Sheet for analysis.
+1. Dynamic Behavior Tracking: Automatically captures and records user interactions, such as time spent on pages and scrolling depth.
+2. Customizable Metrics: Tracks various behaviors like click frequency, engagement time, or specific page interactions.
+3. Automated Data Transfer: Sends collected data directly to a Google Sheet for analysis.
 
 ---
 
@@ -84,6 +84,7 @@ By analyzing this data, the instructor can identify chapters that require furthe
 ---
 
 ### **Benefits**
+
 Enhanced Engagement Insights:
 Helps identify trends in user behavior to improve course design.
 Easy Integration:
@@ -93,6 +94,7 @@ Allows educators to monitor a wide range of metrics.
 ---
 
 ### **Challenges**
+
 Data Privacy:
 Ensure compliance with data regulations like GDPR or FERPA, especially if user identification is collected.
 Script Management:
@@ -101,6 +103,7 @@ Requires access to the webpage source code for JavaScript implementation.
 ---
 
 ### **Next Steps**
+
 Share the tracking implementation with educators.
 Analyze the collected data to refine course content and improve learner engagement.
 Consider additional features, such as integrating analytics tools for automated reporting.
