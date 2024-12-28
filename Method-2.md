@@ -1,17 +1,25 @@
-3.2 Method 2: Behavior Tracking
+**Method 2: Behavior Tracking
+
 This method implements JavaScript-based data tracking to monitor learner behavior on educational platforms. It provides educators with valuable insights into learner engagement levels by capturing user activity metrics and dynamically storing them in Google Sheets using Google Apps Script.
 
-Overview of Features
-Dynamic Behavior Tracking: Automatically captures and records user interactions, such as time spent on pages and scrolling depth.
-Customizable Metrics: Tracks various behaviors like click frequency, engagement time, or specific page interactions.
-Automated Data Transfer: Sends collected data directly to a Google Sheet for analysis.
-Step-by-Step Implementation
-Step 1: JavaScript-Based Tracking
+---
+
+### **Overview of Features
+1. **Dynamic Behavior Tracking: Automatically captures and records user interactions, such as time spent on pages and scrolling depth.
+2. **Customizable Metrics: Tracks various behaviors like click frequency, engagement time, or specific page interactions.
+3. **Automated Data Transfer: Sends collected data directly to a Google Sheet for analysis.
+
+---
+
+### **Step-by-Step Implementation
+
+#### **Step 1: JavaScript-Based Tracking
+
 To collect user behavior data:
 
-Include the following JavaScript snippet on the webpage to track user interactions:
+1. Include the following JavaScript snippet on the webpage to track user interactions:
 
-javascript
+'''javascript
 Copy code
 // Start tracking time
 let startTime = Date.now();
@@ -32,7 +40,9 @@ window.addEventListener('beforeunload', () => {
     headers: { 'Content-Type': 'application/json' },
   });
 });
-Ensure the fetch URL (your-script-id) is replaced with your deployed Google Apps Script Web App ID.
+'''
+
+2. Ensure the fetch URL (your-script-id) is replaced with your deployed Google Apps Script Web App ID.
 
 Step 2: Google Apps Script Setup
 Create a New Script:
