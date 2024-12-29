@@ -129,10 +129,11 @@ Add a definition for your behavior tracking script. For example:
 
 ```plaintext
 * BehaviorTracking[ResourceLoader|default]|BehaviorTracking.js
+```
 BehaviorTracking: Name of the gadget.
 [ResourceLoader|default]: Specifies that the script will use the ResourceLoader and will load by default for all users.
 BehaviorTracking.js: Name of the JavaScript file containing the tracking code.
-```
+
 Save the page.
 
 3. Create the Gadget JavaScript File
