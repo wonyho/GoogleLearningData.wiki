@@ -123,8 +123,8 @@ Save the file and reload your MediaWiki site. This activates the Gadgets extensi
 2. Create the Gadgets Definition Page
 The MediaWiki:Gadgets-definition page is where you define all your gadgets.
 
-Go to https://your-wiki-url/wiki/MediaWiki:Gadgets-definition on your wiki.
-https://okmindmap.org/KoreanWiki/index.php?title=MediaWiki:Gadgets-definition for my case
+Go to https://your-wiki-url/wiki/MediaWiki:Gadgets-definition on your wiki.<br>
+https://okmindmap.org/KoreanWiki/index.php?title=MediaWiki:Gadgets-definition for my case.<br>
 
 Add a definition for your behavior tracking script. For example:
 
@@ -139,7 +139,7 @@ Save the page.
 
 3. Create the Gadget JavaScript File
 Go to https://your-wiki-url/wiki/MediaWiki:Gadget-BehaviorTracking.js.<br>
-https://okmindmap.org/KoreanWiki/index.php?title=MediaWiki:Gadget-BehaviorTracking.js for my case.
+https://okmindmap.org/KoreanWiki/index.php?title=MediaWiki:Gadget-BehaviorTracking.js for my case.<br>
 Add your JavaScript code. For example:
 
 ```javascript
