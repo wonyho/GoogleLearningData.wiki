@@ -138,7 +138,7 @@ BehaviorTracking.js: Name of the JavaScript file containing the tracking code.
 Save the page.
 
 3. Create the Gadget JavaScript File
-Go to https://your-wiki-url/wiki/MediaWiki:Gadget-BehaviorTracking.js.
+Go to https://your-wiki-url/wiki/MediaWiki:Gadget-BehaviorTracking.js.<br>
 https://okmindmap.org/KoreanWiki/index.php?title=MediaWiki:Gadget-BehaviorTracking.js for my case.
 Add your JavaScript code. For example:
 
